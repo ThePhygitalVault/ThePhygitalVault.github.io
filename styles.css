@@ -307,13 +307,15 @@ a {
   transform: scale(1.025);
 }
 
-/* Spread #001 geometry */
-.spread-001 .col-main {
+/* Spread #001 & #003 geometry */
+.spread-001 .col-main,
+.spread-003 .col-main {
   grid-column: 1 / 6;
   aspect-ratio: 3 / 4;
 }
 
-.spread-001 .col-info {
+.spread-001 .col-info,
+.spread-003 .col-info {
   grid-column: 7 / 12;
   padding-top: clamp(0.5rem, 3vw, 2.5rem);
 }
@@ -323,6 +325,15 @@ a {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   gap: 1.25rem;
+  margin-top: 2rem;
+  align-items: end;
+}
+
+.spread-003 .col-detail-row {
+  grid-column: 7 / 13;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
   margin-top: 2rem;
   align-items: end;
 }
@@ -605,7 +616,10 @@ a {
   .spread-001 .col-detail-row,
   .spread-002 .col-main,
   .spread-002 .col-info,
-  .spread-002 .col-detail-row {
+  .spread-002 .col-detail-row,
+  .spread-003 .col-main,
+  .spread-003 .col-info,
+  .spread-003 .col-detail-row {
     grid-column: 1 / 13;
   }
 
